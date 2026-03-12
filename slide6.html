@@ -64,7 +64,26 @@ right:30px;
 top:660px;
 }
 
+/* Page Load Animations - Inline Style Version */
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(30px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.slide-animate {
+  animation: fadeSlideIn 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+/* Initial hidden for slide6 content */
+.slide-container > * {
+  opacity: 0;
+  transform: translateY(20px) scale(0.98);
+}
+i[class*="fa-"] {
+  z-index: 11 !important;
+  position: relative;
+}
+
 </style>
+
 </head>
 
 <body>
@@ -153,7 +172,7 @@ registration and authentication
 <p style="font-size:12px;margin-top:6px;line-height:1.5;">
 <b>VS Code</b> – Development editor<br>
 <b>GitHub</b> – Version control<br>
-<b>Postman</b> – API testing
+
 </p>
 
 </div>
@@ -194,7 +213,20 @@ wrapper.style.transform='translate(-50%, -50%) scale('+scale+')';
 }
 
 window.addEventListener('resize',scaleSlide);
-window.addEventListener('load',scaleSlide);
+
+function animateSlide() {
+  setTimeout(() => {
+    const elements = Array.from(document.querySelectorAll('.slide-container > *'));
+    elements.sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
+    elements.forEach((el, index) => {
+      el.style.animationDelay = `${Math.min(index * 0.05, 0.4)}s`;
+      el.classList.add('slide-animate');
+    });
+  }, 100);
+}
+
+document.addEventListener('DOMContentLoaded', animateSlide);
+window.addEventListener('load', animateSlide);
 
 scaleSlide();
 

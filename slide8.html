@@ -1,169 +1,300 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Smart Waste Management - Thank You</title>
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<!-- Font Awesome -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+
 <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        html, body {
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-            background-color: #000;
-        }
-        
-        .slide-wrapper {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform-origin: center center;
-            transform: translate(-50%, -50%);
-        }
-        
-        body {
-            margin: 0;
-            padding: 0;
-            overflow: hidden;
-            background-color: #FAFCFB;
-            font-family: 'Poppins', sans-serif;
-        }
-        
-        /* Navigation Arrow Styles */
-        .nav-arrow {
-            position: absolute;
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            background-color: #2E7D32;
-            color: white;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            z-index: 100;
-            transition: all 0.3s ease;
-            text-decoration: none;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-        }
-        
-        .nav-arrow:hover {
-            background-color: #1B5E20;
-            transform: scale(1.1);
-        }
-        
-        .nav-arrow-left {
-            left: 30px;
-            top: 660px;
-        }
-        
-        .nav-arrow-right {
-            left: 1130px;
-            top: 660px;
-        }
-        
-        .nav-arrow i {
-            font-size: 20px;
-        }
-    </style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html,body{
+width:100%;
+height:100%;
+overflow:hidden;
+font-family:'Poppins',sans-serif;
+background:#FAFCFB;
+}
+
+.slide-wrapper{
+position:absolute;
+top:50%;
+left:50%;
+transform-origin:center;
+transform:translate(-50%,-50%);
+}
+
+/* navigation arrow */
+
+.nav-arrow{
+position:absolute;
+width:50px;
+height:50px;
+border-radius:50%;
+background:#2E7D32;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+cursor:pointer;
+z-index:100;
+transition:0.3s;
+text-decoration:none;
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.nav-arrow:hover{
+background:#1B5E20;
+transform:scale(1.1);
+}
+
+.nav-arrow-left{
+left:30px;
+top:660px;
+}
+
+/* animation */
+
+@keyframes fadeSlideIn{
+from{
+opacity:0;
+transform:translateY(40px) scale(.95);
+}
+to{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+}
+
+.slide-animate{
+animation:fadeSlideIn .8s ease forwards;
+}
+
+.animate-item{
+opacity:0;
+transform:translateY(40px) scale(.95);
+}
+
+/* QR image */
+
+.project-img{
+position:absolute;
+left:90px;
+top:270px;
+width:220px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+z-index:10;
+transition:.3s;
+}
+
+.project-img:hover{
+transform:scale(1.08);
+}
+
+/* buttons */
+
+.buttons{
+position:absolute;
+left:460px;
+top:670px;
+display:flex;
+gap:20px;
+z-index:20;
+}
+
+.btn{
+padding:12px 28px;
+border-radius:30px;
+font-size:15px;
+font-weight:600;
+text-decoration:none;
+display:flex;
+align-items:center;
+gap:10px;
+transition:0.3s;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.github{
+background:#24292e;
+color:white;
+}
+
+.github:hover{
+background:#000;
+transform:translateY(-2px);
+}
+
+.live{
+background:#2E7D32;
+color:white;
+}
+
+.live:hover{
+background:#1B5E20;
+transform:translateY(-2px);
+}
+
+</style>
 </head>
+
 <body>
+
 <div class="slide-wrapper">
-<div class="slide-container" style="position: relative; width: 1280px; height: 720px; overflow: hidden; background-color: #FAFCFB;">
-<!-- BACKGROUND DECORATIONS (Z-INDEX 1) -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 900px; top: -200px; width: 600px; height: 600px; border-radius: 50%; background-color: #E8F5E9; opacity: 0.6; z-index: 1;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: -200px; top: 400px; width: 500px; height: 500px; border-radius: 50%; background-color: #E0F2F1; opacity: 0.6; z-index: 1;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 100px; top: -50px; width: 150px; height: 150px; border-radius: 50%; border: 15px solid #C8E6C9; opacity: 0.3; z-index: 1;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 1100px; top: 500px; width: 100px; height: 100px; border-radius: 50%; background-color: #00897B; opacity: 0.1; z-index: 1;"></div>
-<!-- HEADER SECTION (Z-INDEX 10) -->
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 140px; top: 70px; width: 1000px; height: 100px; z-index: 10;">
-<p style="color: #2E7D32; font-size: 80px; font-weight: 800; text-align: center; margin: 0; letter-spacing: -1px;">Thank You!</p>
+
+<div style="position:relative;width:1280px;height:720px;background:#FAFCFB;overflow:hidden">
+
+<!-- background shapes -->
+
+<div class="animate-item" style="position:absolute;left:900px;top:-200px;width:600px;height:600px;border-radius:50%;background:#E8F5E9;opacity:.6"></div>
+
+<div class="animate-item" style="position:absolute;left:-200px;top:400px;width:500px;height:500px;border-radius:50%;background:#E0F2F1;opacity:.6"></div>
+
+<!-- TITLE -->
+
+<div class="animate-item" style="position:absolute;left:140px;top:70px;width:1000px">
+<p style="color:#2E7D32;font-size:80px;font-weight:800;text-align:center">
+Thank You!
+</p>
 </div>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 140px; top: 180px; width: 1000px; height: 40px; z-index: 10;">
-<p style="color: #00897B; font-size: 24px; font-weight: 600; text-align: center; margin: 0; text-transform: uppercase; letter-spacing: 2px;">Smart Waste. Smart Cities. Better Tomorrow.</p>
+
+<div class="animate-item" style="position:absolute;left:140px;top:180px;width:1000px">
+<p style="color:#00897B;font-size:24px;font-weight:600;text-align:center;letter-spacing:2px">
+Smart Waste. Smart Cities. Better Tomorrow.
+</p>
 </div>
-<!-- CENTER VISUAL ELEMENT -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 540px; top: 250px; width: 200px; height: 200px; border-radius: 50%; background-color: #ffffff; box-shadow: 0 10px 40px rgba(0,0,0,0.06); z-index: 2;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 550px; top: 260px; width: 180px; height: 180px; border-radius: 50%; background-color: #E8F5E9; z-index: 3;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 560px; top: 270px; width: 160px; height: 160px; border-radius: 50%; border: 2px dashed #2E7D32; opacity: 0.5; z-index: 4;"></div>
-<!-- Main Icon -->
-<i class="fa-solid fa-recycle" data-object="true" data-object-type="icon" style="position: absolute; left: 590px; top: 300px; font-size: 100px; color: #2E7D32; z-index: 10;"></i>
-<!-- Small Decorative Icons around Center -->
-<i class="fa-solid fa-leaf" data-object="true" data-object-type="icon" style="position: absolute; left: 710px; top: 250px; font-size: 32px; color: #00897B; z-index: 10;"></i>
-<i class="fa-solid fa-truck-fast" data-object="true" data-object-type="icon" style="position: absolute; left: 520px; top: 290px; font-size: 24px; color: #4DB6AC; z-index: 10;"></i>
-<i class="fa-solid fa-city" data-object="true" data-object-type="icon" style="position: absolute; left: 700px; top: 400px; font-size: 28px; color: #81C784; z-index: 10;"></i>
-<!-- TEAM SECTION -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 565px; top: 480px; width: 150px; height: 32px; background-color: #E8F5E9; border-radius: 16px; z-index: 2;"></div>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 565px; top: 486px; width: 150px; height: 20px; z-index: 10;">
-<p style="color: #2E7D32; font-size: 13px; font-weight: 700; text-align: center; margin: 0; letter-spacing: 1px;">TEAM MEMBERS</p>
+
+<!-- QR IMAGE -->
+
+<img src="qr-code.png" class="project-img animate-item">
+
+<!-- CENTER ICON -->
+
+<div class="animate-item" style="position:absolute;left:540px;top:250px;width:200px;height:200px;border-radius:50%;background:white;box-shadow:0 10px 40px rgba(0,0,0,0.06)"></div>
+
+<i class="fa-solid fa-recycle animate-item" style="position:absolute;left:590px;top:300px;font-size:100px;color:#2E7D32"></i>
+
+<!-- TEAM LABEL -->
+
+<div class="animate-item" style="position:absolute;left:565px;top:480px;width:150px;height:32px;background:#E8F5E9;border-radius:16px"></div>
+
+<div class="animate-item" style="position:absolute;left:565px;top:486px;width:150px">
+<p style="color:#2E7D32;font-size:13px;font-weight:700;text-align:center;letter-spacing:1px">
+TEAM MEMBERS
+</p>
 </div>
-<!-- Member 1 -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 215px; top: 530px; width: 260px; height: 60px; background-color: #ffffff; border-radius: 30px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); border: 1px solid #E8F5E9; z-index: 2;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 225px; top: 540px; width: 40px; height: 40px; background-color: #E8F5E9; border-radius: 50%; z-index: 3;"></div>
-<i class="fa-solid fa-user" data-object="true" data-object-type="icon" style="position: absolute; left: 239px; top: 552px; font-size: 16px; color: #2E7D32; z-index: 10;"></i>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 275px; top: 548px; width: 190px; height: 24px; z-index: 10;">
-<p style="color: #263238; font-size: 16px; font-weight: 600; margin: 0;">Gopal Kumar Purbey</p>
-</div>
-<!-- Member 2 -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 510px; top: 530px; width: 260px; height: 60px; background-color: #ffffff; border-radius: 30px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); border: 1px solid #E0F2F1; z-index: 2;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 520px; top: 540px; width: 40px; height: 40px; background-color: #E0F2F1; border-radius: 50%; z-index: 3;"></div>
-<i class="fa-solid fa-user" data-object="true" data-object-type="icon" style="position: absolute; left: 534px; top: 552px; font-size: 16px; color: #00897B; z-index: 10;"></i>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 570px; top: 548px; width: 190px; height: 24px; z-index: 10;">
-<p style="color: #263238; font-size: 15px; font-weight: 600; margin: 0;">Nishiraj Singh Panwar</p>
-</div>
-<!-- Member 3 -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 805px; top: 530px; width: 260px; height: 60px; background-color: #ffffff; border-radius: 30px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); border: 1px solid #E8F5E9; z-index: 2;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 815px; top: 540px; width: 40px; height: 40px; background-color: #E8F5E9; border-radius: 50%; z-index: 3;"></div>
-<i class="fa-solid fa-user" data-object="true" data-object-type="icon" style="position: absolute; left: 829px; top: 552px; font-size: 16px; color: #2E7D32; z-index: 10;"></i>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 865px; top: 548px; width: 190px; height: 24px; z-index: 10;">
-<p style="color: #263238; font-size: 16px; font-weight: 600; margin: 0;">Vishal Singh</p>
-</div>
+
+<!-- MEMBER 1 -->
+
+<div class="animate-item" style="position:absolute;left:215px;top:530px;width:260px;height:60px;background:white;border-radius:30px;border:1px solid #E8F5E9"></div>
+
+<p class="animate-item" style="position:absolute;left:275px;top:548px;font-weight:600">
+Gopal Kumar Purbey
+</p>
+
+<!-- MEMBER 2 -->
+
+<div class="animate-item" style="position:absolute;left:510px;top:530px;width:260px;height:60px;background:white;border-radius:30px;border:1px solid #E0F2F1"></div>
+
+<p class="animate-item" style="position:absolute;left:570px;top:548px;font-weight:600">
+Nishiraj Singh Panwar
+</p>
+
+<!-- MEMBER 3 -->
+
+<div class="animate-item" style="position:absolute;left:805px;top:530px;width:260px;height:60px;background:white;border-radius:30px;border:1px solid #E8F5E9"></div>
+
+<p class="animate-item" style="position:absolute;left:865px;top:548px;font-weight:600">
+Vishal Singh
+</p>
+
 <!-- TAGLINE -->
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 140px; top: 630px; width: 1000px; height: 30px; z-index: 10;">
-<p style="color: #546E7A; font-size: 18px; font-weight: 400; font-style: italic; text-align: center; margin: 0;">"Making waste management smarter, one pickup at a time."</p>
+
+<div class="animate-item" style="position:absolute;left:140px;top:630px;width:1000px">
+<p style="color:#546E7A;font-size:18px;text-align:center;font-style:italic">
+"Making waste management smarter, one pickup at a time."
+</p>
 </div>
-<!-- SLIDE NUMBER -->
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 1200px; top: 670px; width: 50px; height: 30px; z-index: 10;">
-<p style="color: #263238; font-size: 14px; font-weight: 600; text-align: right; margin: 0; opacity: 0.5;">8</p>
+
+<!-- BUTTONS -->
+
+<div class="buttons animate-item">
+
+<a href="https://github.com/nishirajsingh/Smart-Waste-Management-System" target="_blank" class="btn github">
+<i class="fa-brands fa-github"></i>
+GitHub
+</a>
+
+<a href="https://smart-waste-management.bytexl.live/" target="_blank" class="btn live">
+<i class="fa-solid fa-globe"></i>
+Live Demo
+</a>
+
 </div>
+
+<!-- slide number -->
+
+<p class="animate-item" style="position:absolute;left:1200px;top:670px;font-weight:600;opacity:.5">
+8
+</p>
+
 </div>
 </div>
 
-<!-- Navigation Arrow - Go to Previous Slide -->
-<a href="slide7.html" class="nav-arrow nav-arrow-left" title="Previous Slide">
-    <i class="fa-solid fa-chevron-left"></i>
+<!-- navigation -->
+
+<a href="slide7.html" class="nav-arrow nav-arrow-left">
+<i class="fa-solid fa-chevron-left"></i>
 </a>
 
 <script>
-    function scaleSlide() {
-        const wrapper = document.querySelector('.slide-wrapper');
-        const slideWidth = 1280;
-        const slideHeight = 720;
-        
-        const viewportWidth = window.innerWidth;
-        const viewportHeight = window.innerHeight;
-        
-        const scaleX = viewportWidth / slideWidth;
-        const scaleY = viewportHeight / slideHeight;
-        
-        const scale = Math.min(scaleX, scaleY);
-        
-        wrapper.style.transform = 'translate(-50%, -50%) scale(' + scale + ')';
-    }
-    
-    window.addEventListener('resize', scaleSlide);
-    window.addEventListener('load', scaleSlide);
-    scaleSlide();
+
+function scaleSlide(){
+
+const wrapper=document.querySelector('.slide-wrapper')
+
+const slideWidth=1280
+const slideHeight=720
+
+const scale=Math.min(
+window.innerWidth/slideWidth,
+window.innerHeight/slideHeight
+)
+
+wrapper.style.transform='translate(-50%,-50%) scale('+scale+')'
+
+}
+
+function animateSlide(){
+
+const elements=document.querySelectorAll('.animate-item')
+
+elements.forEach((el,index)=>{
+
+el.style.animationDelay=index*0.08+"s"
+el.classList.add("slide-animate")
+
+})
+
+}
+
+window.addEventListener("load",()=>{
+scaleSlide()
+animateSlide()
+})
+
+window.addEventListener("resize",scaleSlide)
+
 </script>
+
 </body>
 </html>

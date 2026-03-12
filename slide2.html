@@ -10,6 +10,7 @@
 <!-- Font Awesome -->
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
 <style>
+    
         * {
             margin: 0;
             padding: 0;
@@ -75,6 +76,25 @@
         .nav-arrow i {
             font-size: 20px;
         }
+
+        /* Page Load Animations */
+        @keyframes fadeSlideIn {
+            from { opacity: 0; transform: translateY(30px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .slide-animate {
+            animation: fadeSlideIn 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+        }
+        /* Initial state for content */
+        [data-object="true"] {
+            opacity: 0;
+            transform: translateY(30px) scale(0.95);
+        }
+        /* Icon fix: Ensure above backgrounds */
+        [data-object="true"][data-object-type="icon"] {
+            z-index: 11 !important;
+            position: relative;
+        }
     </style>
 </head>
 <body>
@@ -103,8 +123,8 @@
 <!-- Card 2 -->
 <div data-object="true" data-object-type="shape" style="position: absolute; left: 480px; top: 210px; width: 320px; height: 210px; background-color: #ffffff; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-top: 4px solid #00897B; z-index: 1;"></div>
 <div data-object="true" data-object-type="shape" style="position: absolute; left: 504px; top: 234px; width: 50px; height: 50px; background-color: #E0F2F1; border-radius: 50%; z-index: 1;"></div>
-<i class="fa-solid fa-comments-slash" data-object="true" data-object-type="icon" style="position: absolute; left: 516px; top: 247px; font-size: 24px; color: #00897B; z-index: 10;"></i>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 504px; top: 304px; width: 272px; height: 100px; z-index: 10;">
+<i class="fa-solid fa-comment-dots" data-object="true" data-object-type="icon"
+style="position:absolute; left:516px; top:247px; font-size:24px; color:#00897B; z-index:10;"></i><div data-object="true" data-object-type="textbox" style="position: absolute; left: 504px; top: 304px; width: 272px; height: 100px; z-index: 10;">
 <p style="color: #263238; font-size: 16px; font-weight: 500; line-height: 1.6; margin: 0;">No real-time communication between citizens and the waste collection corporations.</p>
 </div>
 <!-- Card 3 -->
@@ -168,9 +188,21 @@
         wrapper.style.transform = 'translate(-50%, -50%) scale(' + scale + ')';
     }
     
+    function animateSlide() {
+        const elements = Array.from(document.querySelectorAll('[data-object="true"]'));
+        elements.sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
+        elements.forEach((el, index) => {
+            el.style.animationDelay = `${Math.min(index * 0.08, 0.6)}s`;
+            el.classList.add('slide-animate');
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', animateSlide);
+
     window.addEventListener('resize', scaleSlide);
-    window.addEventListener('load', scaleSlide);
+    window.addEventListener('load', () => { scaleSlide(); animateSlide(); });
     scaleSlide();
 </script>
+
 </body>
 </html>

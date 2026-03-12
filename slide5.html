@@ -75,6 +75,23 @@
         .nav-arrow i {
             font-size: 20px;
         }
+
+        /* Page Load Animations */
+        @keyframes fadeSlideIn {
+            from { opacity: 0; transform: translateY(30px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .slide-animate {
+            animation: fadeSlideIn 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+        }
+        [data-object="true"] {
+            opacity: 0;
+            transform: translateY(30px) scale(0.95);
+        }
+        [data-object="true"][data-object-type="icon"] {
+            z-index: 11 !important;
+            position: relative;
+        }
     </style>
 </head>
 <body>
@@ -207,9 +224,21 @@
         wrapper.style.transform = 'translate(-50%, -50%) scale(' + scale + ')';
     }
     
+    function animateSlide() {
+        const elements = Array.from(document.querySelectorAll('[data-object="true"]'));
+        elements.sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
+        elements.forEach((el, index) => {
+            el.style.animationDelay = `${Math.min(index * 0.08, 0.6)}s`;
+            el.classList.add('slide-animate');
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', animateSlide);
+
     window.addEventListener('resize', scaleSlide);
-    window.addEventListener('load', scaleSlide);
+    window.addEventListener('load', () => { scaleSlide(); animateSlide(); });
     scaleSlide();
 </script>
+
 </body>
 </html>
