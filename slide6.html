@@ -1,226 +1,204 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Smart Waste Management - Technologies Used</title>
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<!-- Font Awesome -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
 <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        html, body {
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-            background-color: #000;
-        }
-        
-        .slide-wrapper {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform-origin: center center;
-            transform: translate(-50%, -50%);
-        }
-        
-        body {
-            margin: 0;
-            padding: 0;
-            overflow: hidden;
-            background-color: #F4F7F6;
-            font-family: 'Poppins', sans-serif;
-        }
-        
-        /* Navigation Arrow Styles */
-        .nav-arrow {
-            position: absolute;
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            background-color: #2E7D32;
-            color: white;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            z-index: 100;
-            transition: all 0.3s ease;
-            text-decoration: none;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-        }
-        
-        .nav-arrow:hover {
-            background-color: #1B5E20;
-            transform: scale(1.1);
-        }
-        
-        .nav-arrow-left {
-            left: 30px;
-            top: 660px;
-        }
-        
-        .nav-arrow-right {
-            right: 30px;
-            top: 660px;
-        }
-        
-        .nav-arrow i {
-            font-size: 20px;
-        }
-    </style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html,body{
+width:100%;
+height:100%;
+overflow:hidden;
+background:#000;
+font-family:'Poppins',sans-serif;
+}
+
+.slide-wrapper{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+transform-origin:center;
+}
+
+.nav-arrow{
+position:absolute;
+width:50px;
+height:50px;
+border-radius:50%;
+background:#2E7D32;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+cursor:pointer;
+z-index:100;
+text-decoration:none;
+transition:0.3s;
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.nav-arrow:hover{
+background:#1B5E20;
+transform:scale(1.1);
+}
+
+.nav-arrow-left{
+left:30px;
+top:660px;
+}
+
+.nav-arrow-right{
+right:30px;
+top:660px;
+}
+
+</style>
 </head>
+
 <body>
+
 <div class="slide-wrapper">
-<div class="slide-container" style="position: relative; width: 1280px; height: 720px; overflow: hidden; background-color: #ffffff;">
-<!-- BACKGROUND DECORATIONS (Z-INDEX 1) -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 1050px; top: -150px; width: 400px; height: 400px; border-radius: 50%; background-color: #E8F5E9; opacity: 0.6; z-index: 1;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: -150px; top: 550px; width: 300px; height: 300px; border-radius: 50%; background-color: #00897B; opacity: 0.1; z-index: 1;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 1150px; top: 600px; width: 150px; height: 150px; border-radius: 50%; border: 20px solid #C8E6C9; opacity: 0.3; z-index: 1;"></div>
-<!-- HEADER SECTION (Z-INDEX 10) -->
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 100px; top: 60px; width: 800px; height: 60px; z-index: 10;">
-<p style="color: #2E7D32; font-size: 48px; font-weight: 800; line-height: 1.2; margin: 0; letter-spacing: -0.5px;">Technologies Used</p>
+
+<div class="slide-container" style="position:relative;width:1280px;height:720px;background:white;overflow:hidden;">
+
+<!-- HEADER -->
+
+<div style="position:absolute;left:100px;top:60px;">
+<p style="color:#2E7D32;font-size:48px;font-weight:800;">Technologies Used</p>
 </div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 100px; top: 135px; width: 100px; height: 6px; background-color: #00897B; border-radius: 3px; z-index: 10;"></div>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 100px; top: 155px; width: 1080px; height: 30px; z-index: 10;">
-<p style="color: #263238; font-size: 18px; font-weight: 400; margin: 0; opacity: 0.8;">The robust and scalable tech stack powering the Smart Waste Management platform:</p>
-</div>
-<!-- ROW 1 -->
-<!-- Card 1: Frontend -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 100px; top: 220px; width: 250px; height: 180px; background-color: #ffffff; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); border-top: 4px solid #2E7D32; z-index: 1;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 120px; top: 240px; width: 40px; height: 40px; background-color: #E8F5E9; border-radius: 50%; z-index: 2;"></div>
-<i class="fa-solid fa-laptop-code" data-object="true" data-object-type="icon" style="position: absolute; left: 130px; top: 251px; font-size: 18px; color: #2E7D32; z-index: 10;"></i>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 170px; top: 248px; width: 160px; height: 30px; z-index: 10;">
-<p style="color: #263238; font-size: 16px; font-weight: 700; margin: 0; text-transform: uppercase;">Frontend</p>
-</div>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 116px; top: 295px; width: 218px; height: 90px; z-index: 10;">
-<p style="margin: 0; line-height: 2.2;">
-<span style="display: inline-block; padding: 4px 12px; background-color: #F1F8F6; color: #00897B; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">HTML5</span>
-<span style="display: inline-block; padding: 4px 12px; background-color: #F1F8F6; color: #00897B; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">CSS3</span>
-<span style="display: inline-block; padding: 4px 12px; background-color: #F1F8F6; color: #00897B; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">JavaScript</span>
+
+<div style="position:absolute;left:100px;top:135px;width:100px;height:6px;background:#00897B;border-radius:3px;"></div>
+
+<div style="position:absolute;left:100px;top:155px;width:1080px;">
+<p style="color:#263238;font-size:18px;opacity:0.8;">
+Core technologies used to build the Smart Waste Management system
 </p>
 </div>
-<!-- Card 2: Backend -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 376px; top: 220px; width: 250px; height: 180px; background-color: #ffffff; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); border-top: 4px solid #00897B; z-index: 1;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 396px; top: 240px; width: 40px; height: 40px; background-color: #E0F2F1; border-radius: 50%; z-index: 2;"></div>
-<i class="fa-solid fa-server" data-object="true" data-object-type="icon" style="position: absolute; left: 408px; top: 251px; font-size: 18px; color: #00897B; z-index: 10;"></i>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 446px; top: 248px; width: 160px; height: 30px; z-index: 10;">
-<p style="color: #263238; font-size: 16px; font-weight: 700; margin: 0; text-transform: uppercase;">Backend</p>
-</div>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 392px; top: 295px; width: 218px; height: 90px; z-index: 10;">
-<p style="margin: 0; line-height: 2.2;">
-<span style="display: inline-block; padding: 4px 12px; background-color: #E8F5E9; color: #2E7D32; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">Python</span>
-<span style="display: inline-block; padding: 4px 12px; background-color: #E8F5E9; color: #2E7D32; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">Django</span>
+
+<!-- FRONTEND -->
+
+<div style="position:absolute;left:160px;top:240px;width:250px;height:180px;background:white;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.06);border-top:4px solid #2E7D32;padding:16px;">
+
+<i class="fa-solid fa-laptop-code" style="color:#2E7D32;font-size:20px;"></i>
+<h4 style="margin-top:6px;">Frontend</h4>
+
+<p style="font-size:12px;margin-top:6px;line-height:1.5;">
+<b>HTML5</b> – Page structure<br>
+<b>CSS3</b> – Styling & layout
 </p>
+
 </div>
-<!-- Card 3: Database -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 652px; top: 220px; width: 250px; height: 180px; background-color: #ffffff; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); border-top: 4px solid #2E7D32; z-index: 1;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 672px; top: 240px; width: 40px; height: 40px; background-color: #E8F5E9; border-radius: 50%; z-index: 2;"></div>
-<i class="fa-solid fa-database" data-object="true" data-object-type="icon" style="position: absolute; left: 685px; top: 251px; font-size: 18px; color: #2E7D32; z-index: 10;"></i>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 722px; top: 248px; width: 160px; height: 30px; z-index: 10;">
-<p style="color: #263238; font-size: 16px; font-weight: 700; margin: 0; text-transform: uppercase;">Database</p>
-</div>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 668px; top: 295px; width: 218px; height: 90px; z-index: 10;">
-<p style="margin: 0; line-height: 2.2;">
-<span style="display: inline-block; padding: 4px 12px; background-color: #F1F8F6; color: #00897B; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">SQLite</span>
-<span style="display: inline-block; padding: 4px 12px; background-color: #F1F8F6; color: #00897B; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">PostgreSQL</span>
+
+<!-- BACKEND -->
+
+<div style="position:absolute;left:460px;top:240px;width:250px;height:180px;background:white;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.06);border-top:4px solid #00897B;padding:16px;">
+
+<i class="fa-solid fa-server" style="color:#00897B;font-size:20px;"></i>
+<h4 style="margin-top:6px;">Backend</h4>
+
+<p style="font-size:12px;margin-top:6px;line-height:1.5;">
+<b>Python</b> – Application logic<br>
+<b>Django</b> – Backend framework
 </p>
+
 </div>
-<!-- Card 4: Authentication -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 928px; top: 220px; width: 250px; height: 180px; background-color: #ffffff; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); border-top: 4px solid #00897B; z-index: 1;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 948px; top: 240px; width: 40px; height: 40px; background-color: #E0F2F1; border-radius: 50%; z-index: 2;"></div>
-<i class="fa-solid fa-shield-halved" data-object="true" data-object-type="icon" style="position: absolute; left: 960px; top: 251px; font-size: 18px; color: #00897B; z-index: 10;"></i>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 998px; top: 248px; width: 160px; height: 30px; z-index: 10;">
-<p style="color: #263238; font-size: 16px; font-weight: 700; margin: 0; text-transform: uppercase;">Security</p>
-</div>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 944px; top: 295px; width: 218px; height: 90px; z-index: 10;">
-<p style="margin: 0; line-height: 2.2;">
-<span style="display: inline-block; padding: 4px 12px; background-color: #E8F5E9; color: #2E7D32; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">Django Auth</span>
-<span style="display: inline-block; padding: 4px 12px; background-color: #E8F5E9; color: #2E7D32; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">JWT</span>
+
+<!-- DATABASE -->
+
+<div style="position:absolute;left:760px;top:240px;width:250px;height:180px;background:white;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.06);border-top:4px solid #2E7D32;padding:16px;">
+
+<i class="fa-solid fa-database" style="color:#2E7D32;font-size:20px;"></i>
+<h4 style="margin-top:6px;">Database</h4>
+
+<p style="font-size:12px;margin-top:6px;line-height:1.5;">
+<b>SQLite</b> – Stores system data,<br>
+users and complaints
 </p>
+
 </div>
-<!-- ROW 2 -->
-<!-- Card 5: Real-time -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 100px; top: 430px; width: 250px; height: 180px; background-color: #ffffff; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); border-top: 4px solid #00897B; z-index: 1;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 120px; top: 450px; width: 40px; height: 40px; background-color: #E0F2F1; border-radius: 50%; z-index: 2;"></div>
-<i class="fa-solid fa-bolt" data-object="true" data-object-type="icon" style="position: absolute; left: 134px; top: 461px; font-size: 18px; color: #00897B; z-index: 10;"></i>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 170px; top: 458px; width: 160px; height: 30px; z-index: 10;">
-<p style="color: #263238; font-size: 16px; font-weight: 700; margin: 0; text-transform: uppercase;">Real-Time</p>
-</div>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 116px; top: 505px; width: 218px; height: 90px; z-index: 10;">
-<p style="margin: 0; line-height: 2.2;">
-<span style="display: inline-block; padding: 4px 12px; background-color: #E8F5E9; color: #2E7D32; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">Django Channels</span>
-<span style="display: inline-block; padding: 4px 12px; background-color: #E8F5E9; color: #2E7D32; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">WebSockets</span>
+
+<!-- SECURITY -->
+
+<div style="position:absolute;left:310px;top:460px;width:250px;height:180px;background:white;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.06);border-top:4px solid #00897B;padding:16px;">
+
+<i class="fa-solid fa-shield-halved" style="color:#00897B;font-size:20px;"></i>
+<h4 style="margin-top:6px;">Security</h4>
+
+<p style="font-size:12px;margin-top:6px;line-height:1.5;">
+<b>Django Auth</b> – Secure login,<br>
+registration and authentication
 </p>
+
 </div>
-<!-- Card 6: UI Framework -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 376px; top: 430px; width: 250px; height: 180px; background-color: #ffffff; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); border-top: 4px solid #2E7D32; z-index: 1;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 396px; top: 450px; width: 40px; height: 40px; background-color: #E8F5E9; border-radius: 50%; z-index: 2;"></div>
-<i class="fa-solid fa-layer-group" data-object="true" data-object-type="icon" style="position: absolute; left: 407px; top: 461px; font-size: 18px; color: #2E7D32; z-index: 10;"></i>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 446px; top: 458px; width: 160px; height: 30px; z-index: 10;">
-<p style="color: #263238; font-size: 16px; font-weight: 700; margin: 0; text-transform: uppercase;">UI Framework</p>
-</div>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 392px; top: 505px; width: 218px; height: 90px; z-index: 10;">
-<p style="margin: 0; line-height: 2.2;">
-<span style="display: inline-block; padding: 4px 12px; background-color: #F1F8F6; color: #00897B; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">Bootstrap</span>
+
+<!-- DEV TOOLS -->
+
+<div style="position:absolute;left:670px;top:460px;width:250px;height:180px;background:white;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.06);border-top:4px solid #2E7D32;padding:16px;">
+
+<i class="fa-solid fa-screwdriver-wrench" style="color:#2E7D32;font-size:20px;"></i>
+<h4 style="margin-top:6px;">Dev Tools</h4>
+
+<p style="font-size:12px;margin-top:6px;line-height:1.5;">
+<b>VS Code</b> – Development editor<br>
+<b>GitHub</b> – Version control<br>
+<b>Postman</b> – API testing
 </p>
+
 </div>
-<!-- Card 7: Tools -->
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 652px; top: 430px; width: 526px; height: 180px; background-color: #ffffff; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); border-top: 4px solid #00897B; z-index: 1;"></div>
-<div data-object="true" data-object-type="shape" style="position: absolute; left: 672px; top: 450px; width: 40px; height: 40px; background-color: #E0F2F1; border-radius: 50%; z-index: 2;"></div>
-<i class="fa-solid fa-screwdriver-wrench" data-object="true" data-object-type="icon" style="position: absolute; left: 683px; top: 461px; font-size: 18px; color: #00897B; z-index: 10;"></i>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 722px; top: 458px; width: 160px; height: 30px; z-index: 10;">
-<p style="color: #263238; font-size: 16px; font-weight: 700; margin: 0; text-transform: uppercase;">Dev Tools</p>
+
+<!-- SLIDE NUMBER -->
+
+<div style="position:absolute;left:1200px;top:670px;">
+<p style="font-size:14px;font-weight:600;opacity:0.5;">6</p>
 </div>
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 668px; top: 505px; width: 494px; height: 90px; z-index: 10;">
-<p style="margin: 0; line-height: 2.2;">
-<span style="display: inline-block; padding: 4px 12px; background-color: #E8F5E9; color: #2E7D32; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">VS Code</span>
-<span style="display: inline-block; padding: 4px 12px; background-color: #E8F5E9; color: #2E7D32; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">GitHub</span>
-<span style="display: inline-block; padding: 4px 12px; background-color: #E8F5E9; color: #2E7D32; border-radius: 16px; font-size: 13px; font-weight: 600; margin-right: 4px; margin-bottom: 8px;">Postman</span>
-</p>
-</div>
-<!-- SLIDE NUMBER (Z-INDEX 10) -->
-<div data-object="true" data-object-type="textbox" style="position: absolute; left: 1200px; top: 670px; width: 50px; height: 30px; z-index: 10;">
-<p style="color: #263238; font-size: 14px; font-weight: 600; text-align: right; margin: 0; opacity: 0.5;">6</p>
-</div>
+
 </div>
 </div>
 
-<!-- Navigation Arrows -->
-<a href="slide5.html" class="nav-arrow nav-arrow-left" title="Previous Slide">
-    <i class="fa-solid fa-chevron-left"></i>
+<a href="slide5.html" class="nav-arrow nav-arrow-left">
+<i class="fa-solid fa-chevron-left"></i>
 </a>
-<a href="slide7.html" class="nav-arrow nav-arrow-right" title="Next Slide">
-    <i class="fa-solid fa-chevron-right"></i>
+
+<a href="slide7.html" class="nav-arrow nav-arrow-right">
+<i class="fa-solid fa-chevron-right"></i>
 </a>
 
 <script>
-    function scaleSlide() {
-        const wrapper = document.querySelector('.slide-wrapper');
-        const slideWidth = 1280;
-        const slideHeight = 720;
-        
-        const viewportWidth = window.innerWidth;
-        const viewportHeight = window.innerHeight;
-        
-        const scaleX = viewportWidth / slideWidth;
-        const scaleY = viewportHeight / slideHeight;
-        
-        const scale = Math.min(scaleX, scaleY);
-        
-        wrapper.style.transform = 'translate(-50%, -50%) scale(' + scale + ')';
-    }
-    
-    window.addEventListener('resize', scaleSlide);
-    window.addEventListener('load', scaleSlide);
-    scaleSlide();
+
+function scaleSlide(){
+
+const wrapper=document.querySelector('.slide-wrapper');
+
+const slideWidth=1280;
+const slideHeight=720;
+
+const scaleX=window.innerWidth/slideWidth;
+const scaleY=window.innerHeight/slideHeight;
+
+const scale=Math.min(scaleX,scaleY);
+
+wrapper.style.transform='translate(-50%, -50%) scale('+scale+')';
+
+}
+
+window.addEventListener('resize',scaleSlide);
+window.addEventListener('load',scaleSlide);
+
+scaleSlide();
+
 </script>
+
 </body>
 </html>
